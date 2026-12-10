@@ -17,6 +17,10 @@ Swing a Scythe or Golden Scythe near Lewis, Pierre or Pam and they end up in the
 Behavior is unchanged except the 1.6 API updates (AssetRequested instead of IAssetLoader,
 `Position`/`Name` properties, string item IDs; Iridium Scythe also counts).
 
+## Download and install
+
+The current version is published as an **experimental prerelease** on the [GitHub Releases page](https://github.com/bentleyplayz59-creator/FightingWithNPCs/releases). Download the ZIP asset and extract the `FightingWithNPCs/` folder directly into your SMAPI `Mods/` directory. Back up your save before testing. The release compiles in CI, but in-game behavior and Android compatibility have not yet been verified.
+
 ## Build on GitHub Actions
 Push to `main`/`master` or run the workflow manually. `Pathoschild/SMAPI-ModBuildWorkflow/add-build-environment@v1`
 supplies the game/SMAPI reference assemblies, so no game files are needed. The mod zip is written to `_releases/`
