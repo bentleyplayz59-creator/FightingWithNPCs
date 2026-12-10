@@ -26,7 +26,7 @@ and uploaded by `upload-release-artifacts@v1`.
 `dotnet build FightingWithNPCs.csproj -c Release` (needs a Stardew Valley install, or the same reference assemblies).
 Auto-deploy to `Mods/` is disabled in `Directory.Build.props`.
 
-**Testing status:** The repository's README records that in-game testing and Android compatibility have not yet been verified. Treat any download as an experimental build until tested.
+**Testing status:** The versioned release compiles successfully in GitHub Actions. In-game behavior and Android compatibility have not yet been verified, so this is published as a prerelease for testing.
 
 
 ## Support
