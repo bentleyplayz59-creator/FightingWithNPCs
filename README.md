@@ -1,4 +1,16 @@
-# FightingWithNPCs (Stardew Valley 1.6 port)
+# Fighting With NPCs — Stardew Valley 1.6 Port
+
+<p align="center">
+  <img src="https://img.shields.io/badge/BentleyPlayz-Port%20Maintainer-8B5CF6?style=for-the-badge" alt="BentleyPlayz port maintainer" />
+  <img src="https://img.shields.io/badge/Stardew%20Valley-1.6-2EA44F?style=for-the-badge" alt="Stardew Valley 1.6" />
+  <img src="https://img.shields.io/badge/SMAPI-4.x-2563EB?style=for-the-badge" alt="SMAPI 4.x" />
+  <img src="https://img.shields.io/github/actions/workflow/status/bentleyplayz59-creator/FightingWithNPCs/build.yml?branch=main&style=for-the-badge&label=build" alt="Build status" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/bentleyplayz59-creator/FightingWithNPCs/releases"><img src="https://img.shields.io/badge/RELEASES-Downloads-7C3AED?style=for-the-badge&logo=github" alt="Releases" /></a>
+  &nbsp; <a href="https://discord.gg/g88sJZpdq9">Discord Support</a>
+</p>
 
 Port of EduAnttunes' *Fighting With NPCs* v1.2.0 (Nexus 5865) to Stardew Valley 1.6 / SMAPI 4.
 Swing a Scythe or Golden Scythe near Lewis, Pierre or Pam and they end up in the Hospital.
@@ -14,4 +26,9 @@ and uploaded by `upload-release-artifacts@v1`.
 `dotnet build FightingWithNPCs.csproj -c Release` (needs a Stardew Valley install, or the same reference assemblies).
 Auto-deploy to `Mods/` is disabled in `Directory.Build.props`.
 
-Status: not yet compiled or tested in-game. Android unverified.
+**Testing status:** The repository's README records that in-game testing and Android compatibility have not yet been verified. Treat any download as an experimental build until tested.
+
+
+## Support
+
+For help, join the [BentleyPlayz Discord Support Server](https://discord.gg/g88sJZpdq9). This is a community port; original mod credit remains with EduAnttunes.
